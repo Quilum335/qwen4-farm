@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#2a1f16" />
+  <title>Qwen 4 Farm — День 0 → День 145</title>
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+
+    <!-- HUD -->
+    <div id="hud">
+      <div id="hud-left" class="panel">
+        <div class="row"><span class="ico coin"></span><span id="coins">0¢</span></div>
+        <div class="row"><span class="ico water"></span><div class="bar"><div id="water-fill"></div></div></div>
+        <div class="row"><span class="ico fert"></span><div class="bar"><div id="fert-fill"></div></div></div>
+      </div>
+      <div id="hud-right" class="panel">
+        <span id="day-label">Day 0 · Morning</span><span id="weather-ico"></span>
+      </div>
+    </div>
+
+    <!-- hotbar -->
+    <div id="hotbar"></div>
+
+    <!-- touch controls -->
+    <div id="touch-zone"></div>
+    <div id="touch-buttons">
+      <button id="btn-action" class="tbtn" title="Действие"></button>
+      <button id="btn-interact" class="tbtn" title="Взаимодействие">E</button>
+    </div>
+
+    <!-- top-right menu -->
+    <div id="menu-buttons">
+      <button id="btn-sleep" class="mbtn" title="Спать (пропустить ночь)"></button>
+      <button id="btn-shot" class="mbtn" title="Снимок фермы"></button>
+      <button id="btn-settings" class="mbtn" title="Настройки"></button>
+    </div>
+
+    <!-- night / sleep transition -->
+    <div id="night-fade">
+      <div class="night-card">
+        <span id="night-icon"></span>
+        <span id="night-label"></span>
+      </div>
+    </div>
+
+    <!-- notifications -->
+    <div id="toasts"></div>
+
+    <!-- modal panels -->
+    <div id="modal" class="hidden">
+      <div id="modal-card" class="panel">
+        <div id="modal-head"><span id="modal-title"></span><button id="modal-close">✕</button></div>
+        <div id="modal-body"></div>
+      </div>
+    </div>
+
+    <!-- interact hint -->
+    <div id="hint" class="hidden"></div>
+
+    <!-- start / audio unlock overlay -->
+    <div id="start-overlay">
+      <div class="start-card panel">
+        <h1 id="start-title">Qwen 4 Farm</h1>
+        <p>Уютная пиксельная ферма. Расчисти участок, выращивай урожай, автоматизируй рутину.</p>
+        <p class="dim">WASD / стрелки — ходьба · E — взаимодействие · ЛКМ / Пробел — инструмент · 1–5 — слоты</p>
+        <button id="btn-start">Начать игру</button>
+      </div>
+    </div>
+  </div>
+  <script type="module" src="/src/game/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+footage/
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.docx
+*.zip
+.DS_Store
+MOTION_TZ.md
+TELEGRAM_POST.md
+HOW_IT_WAS_MADE.md
+thumbnails/
